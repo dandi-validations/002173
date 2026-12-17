@@ -1,0 +1,258 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:50:56,245 [    INFO] Validating 229 files
+2026-12-17 13:51:10,164 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:51:10,472 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:51:10,730 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:51:11,603 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:51:11,709 [    INFO] [1/229] sub-WVU014/sub-WVU014_ses-WVU014-6-8-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:11,760 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:51:11,882 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:51:11,911 [    INFO] [2/229] sub-WVU014/sub-WVU014_ses-WVU014-6-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:12,103 [    INFO] [3/229] sub-WVU014/sub-WVU014_ses-WVU014-6-10-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:12,475 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:51:12,568 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:51:12,852 [    INFO] [4/229] sub-WVU014/sub-WVU014_ses-WVU014-6-9-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:13,009 [    INFO] [5/229] sub-WVU014/sub-WVU014_ses-WVU014-6-3-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:13,086 [    INFO] [6/229] sub-WVU014/sub-WVU014_ses-WVU014-6-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:13,867 [    INFO] [7/229] sub-WVU070/sub-WVU070_ses-WVU070-11-2-26-real-edf_ecephys.nwb: OK
+2026-12-17 13:51:14,122 [    INFO] [8/229] sub-WVU014/sub-WVU014_ses-WVU014-6-5-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:16,243 [    INFO] [9/229] sub-WVU070/sub-WVU070_ses-WVU070-11-5-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:16,753 [    INFO] [10/229] sub-WVU070/sub-WVU070_ses-WVU070-10-27-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:16,954 [    INFO] [11/229] sub-WVU070/sub-WVU070_ses-WVU070-10-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:17,332 [    INFO] [12/229] sub-WVU070/sub-WVU070_ses-WVU070-11-2-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:17,951 [    INFO] [13/229] sub-WVU070/sub-WVU070_ses-WVU070-10-28-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:18,092 [    INFO] [14/229] sub-WVU070/sub-WVU070_ses-WVU070-11-3-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:18,672 [    INFO] [15/229] sub-WVU070/sub-WVU070_ses-WVU070-10-27-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:19,225 [    INFO] [16/229] sub-WVU070/sub-WVU070_ses-WVU070-11-4-26-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:21,397 [    INFO] [17/229] sub-WVU070/sub-WVU070_ses-WVU070-10-29-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:21,463 [    INFO] [18/229] sub-WVU070/sub-WVU070_ses-WVU070-10-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:22,193 [    INFO] [19/229] sub-WVU070/sub-WVU070_ses-WVU070-11-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:22,552 [    INFO] [20/229] sub-WVU070/sub-WVU070_ses-WVU070-11-3-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:22,941 [    INFO] [21/229] sub-WVU015/sub-WVU015_ses-WVU015-6-9-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:23,118 [    INFO] [22/229] sub-WVU015/sub-WVU015_ses-WVU015-6-8-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:23,412 [    INFO] [23/229] sub-WVU015/sub-WVU015_ses-WVU015-6-10-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:24,329 [    INFO] [24/229] sub-WVU015/sub-WVU015_ses-WVU015-6-2-26-real-edf_ecephys.nwb: OK
+2026-12-17 13:51:26,348 [    INFO] [25/229] sub-WVU015/sub-WVU015_ses-WVU015-6-5-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:26,679 [    INFO] [26/229] sub-WVU064/sub-WVU064_ses-WVU064-10-28-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:27,092 [    INFO] [27/229] sub-WVU064/sub-WVU064_ses-WVU064-11-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:27,714 [    INFO] [28/229] sub-WVU064/sub-WVU064_ses-WVU064-11-3-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:27,773 [    INFO] [29/229] sub-WVU064/sub-WVU064_ses-WVU064-10-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:27,944 [    INFO] [30/229] sub-WVU064/sub-WVU064_ses-WVU064-11-4-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:28,615 [    INFO] [31/229] sub-WVU064/sub-WVU064_ses-WVU064-10-26-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:29,087 [    INFO] [32/229] sub-WVU064/sub-WVU064_ses-WVU064-10-29-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:31,641 [    INFO] [33/229] sub-WVU064/sub-WVU064_ses-WVU064-10-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:31,799 [    INFO] [34/229] sub-WVU064/sub-WVU064_ses-WVU064-11-2-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:32,680 [    INFO] [35/229] sub-WVU064/sub-WVU064_ses-WVU064-11-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:32,896 [    INFO] [36/229] sub-WVU064/sub-WVU064_ses-WVU064-11-2-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:33,136 [    INFO] [37/229] sub-WVU064/sub-WVU064_ses-WVU064-10-27-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:33,447 [    INFO] [38/229] sub-WVU064/sub-WVU064_ses-WVU064-10-26-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:33,662 [    INFO] [39/229] sub-WVU064/sub-WVU064_ses-WVU064-11-2-26-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:34,508 [    INFO] [40/229] sub-WVU064/sub-WVU064_ses-WVU064-11-3-26-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:36,519 [    INFO] [41/229] sub-WVU064/sub-WVU064_ses-WVU064-10-28-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:36,891 [    INFO] [42/229] sub-WVU066/sub-WVU066_ses-WVU066-10-26-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:37,661 [    INFO] [43/229] sub-WVU066/sub-WVU066_ses-WVU066-10-27-26-Real-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:38,119 [    INFO] [44/229] sub-WVU066/sub-WVU066_ses-WVU066-11-4-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:38,289 [    INFO] [45/229] sub-WVU066/sub-WVU066_ses-WVU066-10-28-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:38,334 [    INFO] [46/229] sub-WVU066/sub-WVU066_ses-WVU066-10-30-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:38,429 [    INFO] [47/229] sub-WVU066/sub-WVU066_ses-WVU066-11-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:39,558 [    INFO] [48/229] sub-WVU066/sub-WVU066_ses-WVU066-11-4-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:40,964 [    INFO] [49/229] sub-WVU066/sub-WVU066_ses-WVU066-10-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:41,467 [    INFO] [50/229] sub-WVU066/sub-WVU066_ses-WVU066-10-27-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:42,555 [    INFO] [51/229] sub-WVU066/sub-WVU066_ses-WVU066-11-3-26-real-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:42,867 [    INFO] [52/229] sub-WVU066/sub-WVU066_ses-WVU066-11-3-26-real-edf_ecephys.nwb: OK
+2026-12-17 13:51:43,090 [    INFO] [53/229] sub-WVU066/sub-WVU066_ses-WVU066-10-28-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:43,535 [    INFO] [54/229] sub-WVU066/sub-WVU066_ses-WVU066-10-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:44,065 [    INFO] [55/229] sub-WVU066/sub-WVU066_ses-WVU066-11-3-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:51:44,175 [    INFO] [56/229] sub-WVU066/sub-WVU066_ses-WVU066-10-27-26-Real-edf_ecephys.nwb: OK
+2026-12-17 13:51:45,361 [    INFO] [57/229] sub-WVU066/sub-WVU066_ses-WVU066-10-30-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:46,612 [    INFO] [58/229] sub-WVU066/sub-WVU066_ses-WVU066-11-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:47,453 [    INFO] [59/229] sub-WVU066/sub-WVU066_ses-WVU066-11-3-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:47,584 [    INFO] [60/229] sub-WVU020/sub-WVU020_ses-WVU020-6-9-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:47,852 [    INFO] [61/229] sub-WVU066/sub-WVU066_ses-WVU066-11-4-26-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:48,294 [    INFO] [62/229] sub-WVU020/sub-WVU020_ses-WVU020-6-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:48,451 [    INFO] [63/229] sub-WVU020/sub-WVU020_ses-WVU020-6-11-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:49,254 [    INFO] [64/229] sub-WVU020/sub-WVU020_ses-WVU020-6-12-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:50,382 [    INFO] [65/229] sub-WVU020/sub-WVU020_ses-WVU020-6-5-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:51,512 [    INFO] [66/229] sub-WVU020/sub-WVU020_ses-WVU020-6-10-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:52,235 [    INFO] [67/229] sub-WVU020/sub-WVU020_ses-WVU020-6-8-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:52,297 [    INFO] [68/229] sub-WVU018/sub-WVU018_ses-WVU018-6-12-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:52,859 [    INFO] [69/229] sub-WVU018/sub-WVU018_ses-WVU018-6-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:52,944 [    INFO] [70/229] sub-WVU018/sub-WVU018_ses-WVU018-6-9-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:53,473 [    INFO] [71/229] sub-WVU018/sub-WVU018_ses-WVU018-6-10-26-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:53,685 [    INFO] [72/229] sub-WVU018/sub-WVU018_ses-WVU018-6-5-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:56,074 [    INFO] [73/229] sub-WVU018/sub-WVU018_ses-WVU018-6-11-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:56,882 [    INFO] [74/229] sub-WVU018/sub-WVU018_ses-WVU018-6-8-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:57,158 [    INFO] [75/229] sub-WVU018/sub-WVU018_ses-WVU018-6-10-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:57,526 [    INFO] [76/229] sub-WVU018/sub-WVU018_ses-WVU018-6-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:57,695 [    INFO] [77/229] sub-WVU067/sub-WVU067_ses-WVU067-10-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:58,453 [    INFO] [78/229] sub-WVU067/sub-WVU067_ses-WVU067-10-27-26-edf_ecephys.nwb: OK
+2026-12-17 13:51:58,528 [    INFO] [79/229] sub-WVU067/sub-WVU067_ses-WVU067-11-3-26-1-edf_ecephys.nwb: OK
+2026-12-17 13:51:59,219 [    INFO] [80/229] sub-WVU067/sub-WVU067_ses-WVU067-10-28-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:01,530 [    INFO] [81/229] sub-WVU067/sub-WVU067_ses-WVU067-10-28-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:01,959 [    INFO] [82/229] sub-WVU067/sub-WVU067_ses-WVU067-11-3-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:02,411 [    INFO] [83/229] sub-WVU067/sub-WVU067_ses-WVU067-11-3-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:02,549 [    INFO] [84/229] sub-WVU067/sub-WVU067_ses-WVU067-11-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:02,789 [    INFO] [85/229] sub-WVU067/sub-WVU067_ses-WVU067-10-30-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:03,372 [    INFO] [86/229] sub-WVU067/sub-WVU067_ses-WVU067-11-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:03,862 [    INFO] [87/229] sub-WVU067/sub-WVU067_ses-WVU067-10-28-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:52:04,066 [    INFO] [88/229] sub-WVU067/sub-WVU067_ses-WVU067-11-3-26-night-2-edf_ecephys.nwb: OK
+2026-12-17 13:52:06,157 [    INFO] [89/229] sub-WVU067/sub-WVU067_ses-WVU067-10-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:07,026 [    INFO] [90/229] sub-WVU067/sub-WVU067_ses-WVU067-11-3-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:52:07,233 [    INFO] [91/229] sub-WVU067/sub-WVU067_ses-WVU067-10-26-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:07,308 [    INFO] [92/229] sub-WVU067/sub-WVU067_ses-WVU067-11-5-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:07,843 [    INFO] [93/229] sub-WVU077/sub-WVU077_ses-WVU077-12-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:08,034 [    INFO] [94/229] sub-WVU077/sub-WVU077_ses-WVU077-11-29-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:08,637 [    INFO] [95/229] sub-WVU077/sub-WVU077_ses-WVU077-11-26-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:09,547 [    INFO] [96/229] sub-WVU077/sub-WVU077_ses-WVU077-11-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:10,891 [    INFO] [97/229] sub-WVU077/sub-WVU077_ses-WVU077-12-1-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:11,373 [    INFO] [98/229] sub-WVU077/sub-WVU077_ses-WVU077-11-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:11,824 [    INFO] [99/229] sub-WVU077/sub-WVU077_ses-WVU077-11-27-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:12,160 [    INFO] [100/229] sub-WVU077/sub-WVU077_ses-WVU077-11-28-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:12,972 [    INFO] [101/229] sub-WVU077/sub-WVU077_ses-WVU077-11-26-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:13,202 [    INFO] [102/229] sub-WVU077/sub-WVU077_ses-WVU077-11-27-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:13,411 [    INFO] [103/229] sub-WVU077/sub-WVU077_ses-WVU077-11-28-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:52:14,490 [    INFO] [104/229] sub-WVU077/sub-WVU077_ses-WVU077-11-30-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:15,421 [    INFO] [105/229] sub-WVU077/sub-WVU077_ses-WVU077-11-28-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:15,614 [    INFO] [106/229] sub-WVU016/sub-WVU016_ses-WVU016-6-9-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:16,544 [    INFO] [107/229] sub-WVU016/sub-WVU016_ses-WVU016-6-11-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:17,215 [    INFO] [108/229] sub-WVU016/sub-WVU016_ses-WVU016-6-10-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:17,876 [    INFO] [109/229] sub-WVU016/sub-WVU016_ses-WVU016-6-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:18,697 [    INFO] [110/229] sub-WVU016/sub-WVU016_ses-WVU016-6-8-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:19,118 [    INFO] [111/229] sub-WVU016/sub-WVU016_ses-WVU016-6-5-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:19,713 [    INFO] [112/229] sub-WVU017/sub-WVU017_ses-WVU017-6-5-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:20,035 [    INFO] [113/229] sub-WVU017/sub-WVU017_ses-WVU017-6-8-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:20,404 [    INFO] [114/229] sub-WVU017/sub-WVU017_ses-WVU017-6-9-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:20,963 [    INFO] [115/229] sub-WVU017/sub-WVU017_ses-WVU017-6-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:22,005 [    INFO] [116/229] sub-WVU017/sub-WVU017_ses-WVU017-6-11-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:23,166 [    INFO] [117/229] sub-WVU017/sub-WVU017_ses-WVU017-6-10-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:23,193 [    INFO] [118/229] sub-WVU017/sub-WVU017_ses-WVU017-6-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:23,942 [    INFO] [119/229] sub-WVU019/sub-WVU019_ses-WVU019-6-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:24,740 [    INFO] [120/229] sub-WVU019/sub-WVU019_ses-WVU019-6-5-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:25,190 [    INFO] [121/229] sub-WVU019/sub-WVU019_ses-WVU019-6-12-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:26,054 [    INFO] [122/229] sub-WVU019/sub-WVU019_ses-WVU019-6-11-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:26,771 [    INFO] [123/229] sub-WVU019/sub-WVU019_ses-WVU019-6-8-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:27,577 [    INFO] [124/229] sub-WVU019/sub-WVU019_ses-WVU019-6-9-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:28,963 [    INFO] [125/229] sub-WVU019/sub-WVU019_ses-WVU019-6-10-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:29,489 [    INFO] [126/229] sub-WVU063/sub-WVU063_ses-WVU063-11-2-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:29,621 [    INFO] [127/229] sub-WVU063/sub-WVU063_ses-WVU063-10-27-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:29,792 [    INFO] [128/229] sub-WVU063/sub-WVU063_ses-WVU063-10-29-26-real-edf_ecephys.nwb: OK
+2026-12-17 13:52:29,893 [    INFO] [129/229] sub-WVU063/sub-WVU063_ses-WVU063-11-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:30,513 [    INFO] [130/229] sub-WVU063/sub-WVU063_ses-WVU063-10-26-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:31,205 [    INFO] [131/229] sub-WVU063/sub-WVU063_ses-WVU063-10-29-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:32,180 [    INFO] [132/229] sub-WVU063/sub-WVU063_ses-WVU063-10-26-26-1-edf_ecephys.nwb: OK
+2026-12-17 13:52:33,980 [    INFO] [133/229] sub-WVU063/sub-WVU063_ses-WVU063-11-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:34,060 [    INFO] [134/229] sub-WVU063/sub-WVU063_ses-WVU063-11-4-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:34,144 [    INFO] [135/229] sub-WVU063/sub-WVU063_ses-WVU063-11-3-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:34,801 [    INFO] [136/229] sub-WVU063/sub-WVU063_ses-WVU063-10-28-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:34,877 [    INFO] [137/229] sub-WVU063/sub-WVU063_ses-WVU063-11-4-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:52:35,544 [    INFO] [138/229] sub-WVU063/sub-WVU063_ses-WVU063-10-27-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:36,033 [    INFO] [139/229] sub-WVU063/sub-WVU063_ses-WVU063-10-26-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:36,848 [    INFO] [140/229] sub-WVU063/sub-WVU063_ses-WVU063-11-4-26-night-2-edf_ecephys.nwb: OK
+2026-12-17 13:52:37,896 [    INFO] [141/229] sub-WVU063/sub-WVU063_ses-WVU063-10-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:38,733 [    INFO] [142/229] sub-WVU063/sub-WVU063_ses-WVU063-11-2-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:52:39,344 [    INFO] [143/229] sub-WVU027/sub-WVU027_ses-WVU027-6-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:39,461 [    INFO] [144/229] sub-WVU027/sub-WVU027_ses-WVU027-6-26-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:40,311 [    INFO] [145/229] sub-WVU027/sub-WVU027_ses-WVU027-6-25-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:40,602 [    INFO] [146/229] sub-WVU027/sub-WVU027_ses-WVU027-6-24-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:41,136 [    INFO] [147/229] sub-WVU027/sub-WVU027_ses-WVU027-7-1-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:42,059 [    INFO] [148/229] sub-WVU027/sub-WVU027_ses-WVU027-6-25-26-Part-2-edf_ecephys.nwb: OK
+2026-12-17 13:52:42,592 [    INFO] [149/229] sub-WVU027/sub-WVU027_ses-WVU027-6-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:43,289 [    INFO] [150/229] sub-WVU028/sub-WVU028_ses-WVU028-7-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:43,866 [    INFO] [151/229] sub-WVU028/sub-WVU028_ses-WVU028-6-25-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:44,636 [    INFO] [152/229] sub-WVU028/sub-WVU028_ses-WVU028-6-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:45,363 [    INFO] [153/229] sub-WVU028/sub-WVU028_ses-WVU028-6-26-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:45,915 [    INFO] [154/229] sub-WVU028/sub-WVU028_ses-WVU028-6-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:46,065 [    INFO] [155/229] sub-WVU028/sub-WVU028_ses-WVU028-7-1-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:46,888 [    INFO] [156/229] sub-WVU065/sub-WVU065_ses-WVU065-10-28-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:47,701 [    INFO] [157/229] sub-WVU065/sub-WVU065_ses-WVU065-10-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:47,746 [    INFO] [158/229] sub-WVU065/sub-WVU065_ses-WVU065-11-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:48,758 [    INFO] [159/229] sub-WVU065/sub-WVU065_ses-WVU065-10-26-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:49,413 [    INFO] [160/229] sub-WVU065/sub-WVU065_ses-WVU065-10-28-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:50,020 [    INFO] [161/229] sub-WVU065/sub-WVU065_ses-WVU065-11-4-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:50,798 [    INFO] [162/229] sub-WVU065/sub-WVU065_ses-WVU065-10-30-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:51,496 [    INFO] [163/229] sub-WVU065/sub-WVU065_ses-WVU065-11-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:51,528 [    INFO] [164/229] sub-WVU065/sub-WVU065_ses-WVU065-10-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:52,666 [    INFO] [165/229] sub-WVU065/sub-WVU065_ses-WVU065-11-2-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:53,298 [    INFO] [166/229] sub-WVU065/sub-WVU065_ses-WVU065-10-27-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:53,332 [    INFO] [167/229] sub-WVU065/sub-WVU065_ses-WVU065-11-3-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:54,506 [    INFO] [168/229] sub-WVU076/sub-WVU076_ses-WVU076-11-28-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:55,215 [    INFO] [169/229] sub-WVU076/sub-WVU076_ses-WVU076-12-1-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:55,661 [    INFO] [170/229] sub-WVU076/sub-WVU076_ses-WVU076-12-2-26-1-edf_ecephys.nwb: OK
+2026-12-17 13:52:56,762 [    INFO] [171/229] sub-WVU076/sub-WVU076_ses-WVU076-12-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:57,083 [    INFO] [172/229] sub-WVU076/sub-WVU076_ses-WVU076-11-26-26-1-edf_ecephys.nwb: OK
+2026-12-17 13:52:58,164 [    INFO] [173/229] sub-WVU076/sub-WVU076_ses-WVU076-11-26-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:52:58,788 [    INFO] [174/229] sub-WVU076/sub-WVU076_ses-WVU076-11-26-26-edf_ecephys.nwb: OK
+2026-12-17 13:52:59,076 [    INFO] [175/229] sub-WVU076/sub-WVU076_ses-WVU076-11-27-26-1-edf_ecephys.nwb: OK
+2026-12-17 13:53:00,155 [    INFO] [176/229] sub-WVU076/sub-WVU076_ses-WVU076-11-28-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:01,005 [    INFO] [177/229] sub-WVU076/sub-WVU076_ses-WVU076-11-27-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:53:01,171 [    INFO] [178/229] sub-WVU076/sub-WVU076_ses-WVU076-11-29-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:53:02,089 [    INFO] [179/229] sub-WVU076/sub-WVU076_ses-WVU076-11-26-26-night-1-edf_ecephys.nwb: OK
+2026-12-17 13:53:02,746 [    INFO] [180/229] sub-WVU076/sub-WVU076_ses-WVU076-11-27-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:03,596 [    INFO] [181/229] sub-WVU076/sub-WVU076_ses-WVU076-11-27-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:53:03,709 [    INFO] [182/229] sub-WVU076/sub-WVU076_ses-WVU076-11-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:04,604 [    INFO] [183/229] sub-WVU076/sub-WVU076_ses-WVU076-11-30-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:53:05,196 [    INFO] [184/229] sub-WVU076/sub-WVU076_ses-WVU076-11-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:05,982 [    INFO] [185/229] sub-WVU013/sub-WVU013_ses-WVU013-6-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:06,356 [    INFO] [186/229] sub-WVU013/sub-WVU013_ses-WVU013-6-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:07,137 [    INFO] [187/229] sub-WVU013/sub-WVU013_ses-WVU013-6-3-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:07,638 [    INFO] [188/229] sub-WVU013/sub-WVU013_ses-WVU013-6-5-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:08,854 [    INFO] [189/229] sub-WVU013/sub-WVU013_ses-WVU013-6-9-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:09,270 [    INFO] [190/229] sub-WVU013/sub-WVU013_ses-WVU0013-6-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:09,984 [    INFO] [191/229] sub-WVU024/sub-WVU024_ses-WVU024-6-24-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:10,060 [    INFO] [192/229] sub-WVU013/sub-WVU013_ses-WVU013-6-8-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:10,666 [    INFO] [193/229] sub-WVU024/sub-WVU024_ses-WVU024-6-26-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:11,272 [    INFO] [194/229] sub-WVU024/sub-WVU024_ses-WVU024-6-23-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:12,029 [    INFO] [195/229] sub-WVU024/sub-WVU024_ses-WVU024-6-25-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:12,211 [    INFO] [196/229] sub-WVU024/sub-WVU024_ses-WVU024-6-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:13,470 [    INFO] [197/229] sub-WVU024/sub-WVU024_ses-WVU024-6-24-26-1-edf_ecephys.nwb: OK
+2026-12-17 13:53:14,326 [    INFO] [198/229] sub-WVU025/sub-WVU025_ses-WVU025-6-26-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:14,641 [    INFO] [199/229] sub-WVU024/sub-WVU024_ses-WVU024-6-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:15,555 [    INFO] [200/229] sub-WVU025/sub-WVU025_ses-WVU025-6-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:15,584 [    INFO] [201/229] sub-WVU025/sub-WVU025_ses-WVU025-6-25-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:15,709 [    INFO] [202/229] sub-WVU025/sub-WVU025_ses-WVU025-6-24-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:16,819 [    INFO] [203/229] sub-WVU025/sub-WVU025_ses-WVU025-7-1-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:17,566 [    INFO] [204/229] sub-WVU025/sub-WVU025_ses-WVU025-6-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:18,298 [    INFO] [205/229] sub-WVU033/sub-WVU033_ses-WVU033-6-26-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:18,972 [    INFO] [206/229] sub-WVU033/sub-WVU033_ses-WVU033-7-1-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:19,684 [    INFO] [207/229] sub-WVU033/sub-WVU033_ses-WVU033-7-3-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:20,193 [    INFO] [208/229] sub-WVU033/sub-WVU033_ses-WVU033-6-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:21,074 [    INFO] [209/229] sub-WVU033/sub-WVU033_ses-WVU033-7-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:21,329 [    INFO] [210/229] sub-WVU033/sub-WVU033_ses-WVU033-6-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:22,309 [    INFO] [211/229] sub-WVU030/sub-WVU030_ses-WVU030-7-1-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:22,617 [    INFO] [212/229] sub-WVU030/sub-WVU030_ses-WVU030-6-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:23,225 [    INFO] [213/229] sub-WVU030/sub-WVU030_ses-WVU030-7-2-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:24,034 [    INFO] [214/229] sub-WVU030/sub-WVU030_ses-WVU030-6-25-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:24,876 [    INFO] [215/229] sub-WVU030/sub-WVU030_ses-WVU030-6-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:25,491 [    INFO] [216/229] sub-WVU030/sub-WVU030_ses-WVU030-6-26-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:26,020 [    INFO] [217/229] sub-WVU069/sub-WVU069_ses-WVU069-10-29-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:26,200 [    INFO] [218/229] sub-WVU069/sub-WVU069_ses-WVU069-10-28-26-real-edf_ecephys.nwb: OK
+2026-12-17 13:53:27,093 [    INFO] [219/229] sub-WVU069/sub-WVU069_ses-WVU069-10-27-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:53:27,803 [    INFO] [220/229] sub-WVU069/sub-WVU069_ses-WVU069-10-30-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:53:28,183 [    INFO] [221/229] sub-WVU069/sub-WVU069_ses-WVU069-10-29-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:53:28,929 [    INFO] [222/229] sub-WVU069/sub-WVU069_ses-WVU069-11-4-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:29,454 [    INFO] [223/229] sub-WVU069/sub-WVU069_ses-WVU069-11-5-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:53:29,867 [    INFO] [224/229] sub-WVU069/sub-WVU069_ses-WVU069-11-2-26-real-edf_ecephys.nwb: OK
+2026-12-17 13:53:30,096 [    INFO] [225/229] sub-WVU069/sub-WVU069_ses-WVU069-10-27-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:30,304 [    INFO] [226/229] sub-WVU069/sub-WVU069_ses-WVU069-11-3-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:30,760 [    INFO] [227/229] sub-WVU069/sub-WVU069_ses-WVU069-11-3-26-night-edf_ecephys.nwb: OK
+2026-12-17 13:53:30,944 [    INFO] [228/229] sub-WVU069/sub-WVU069_ses-WVU069-10-30-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:31,195 [    INFO] [229/229] sub-WVU069/sub-WVU069_ses-WVU069-10-28-26-edf_ecephys.nwb: OK
+2026-12-17 13:53:32,503 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 229
+By severity:
+  INFO: 229
+By validator:
+  dandi: 229
+By standard:
+  DANDI-LAYOUT: 229
+2026-12-17 13:53:32,503 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.50.53Z-4057.log
+2026-12-17 13:53:33,362 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.53.33Z-54456.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
